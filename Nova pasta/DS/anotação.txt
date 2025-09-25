@@ -1,0 +1,68 @@
+Atributos (Getters e Setters)
+- Público
+- Privado __
+- Protegido -> _
+
+get -> Obtem informação
+set -> "coloca" a informação
+
+====Público====
+ex.:
+
+class Pessoa:
+    def__init__(self,nome):
+        self.nome = nome # Atributo Público
+
+p = Pessoa("Pedro)
+print(p.nome) # Acessando fora
+p.nome = "Ana Silva" # Modificando de fora
+print(p.nome)
+
+====Protegido====
+class conta:
+    def__init__(self,saldo):
+    self._saldo # Atributo Protegido
+
+c=Conta(100)
+print(c_saldo) # Funciona, mas é considerado má prática! 
+
+====Privado====
+
+class Funcionario:
+    def__init__(self, nome, cpf):
+        self.nome = none
+        self.__cpf = cpf # Atributo "privado"
+
+    def exibir_dados(self):
+
+    print(f"Nome:(self.nome), CPF:
+    [self.__cpf]") # Acesso Interno Funciona
+
+    f=Funcionario("Carlos",
+    "123.456.789-00")
+
+    #print(f.__cpf) # ISSO DARÁ UM ERRO! Atribute Error
+    
+    # Jeito de burlar (NÂO FAÇA ISSO, é só para entender como funciona):
+
+    print (f_.Funcionario__cpf)
+
+    -/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-/-
+
+    self.__Funcionario__cargo
+            ^class        ^Atributo
+
+    lista alf2=[A,B,C]
+        -> Pode alterar, deletar e sobre escrever dados
+    
+    tupla beta=(0,1,2)
+        -> NÃO pode alterar, deletar e sobre escrever dados
+        
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+git init -> transforma o diretório em um repositório.
+
+git add . -> coisa todos os arquivos
+
+git commit -> commita os arquivos (save state)
