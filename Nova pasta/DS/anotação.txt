@@ -66,3 +66,4 @@ git init -> transforma o diretório em um repositório.
 git add . -> coisa todos os arquivos
 
 git commit -> commita os arquivos (save state)
+
