@@ -1,4 +1,4 @@
-class Livro:
+class Livro: # estete
     def __init__(self, titulo, autor, ano_publicacao, preco, quantidade_estoque=0):
         self.titulo = titulo
         self.autor = autor
